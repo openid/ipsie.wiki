@@ -8,6 +8,8 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 
 * 2024-11-19
 
+[Full Calendar](https://openid.net/calendar/)
+
 ## Meeting Notes
 
 * [2024-11-12](https://github.com/openid/ipsie/wiki/2024%E2%80%9011%E2%80%9012)
