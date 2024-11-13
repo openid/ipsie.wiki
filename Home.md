@@ -7,6 +7,8 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 ## Meeting Notes
 
 * [2024-11-12](https://github.com/openid/ipsie/wiki/2024%E2%80%9011%E2%80%9012)
+* [2024-10-22](https://github.com/openid/ipsie/wiki/2024%E2%80%9010%E2%80%9022)
+* [2024-10-08](https://github.com/openid/ipsie/wiki/2024%E2%80%9010%E2%80%9008)
 
 ## Mailing List Archives
 
