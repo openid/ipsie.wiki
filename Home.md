@@ -4,6 +4,10 @@ Weekly on Tuesdays at 9am Pacific Time
 
 Zoom meeting link: https://openid.net/wg/ipsie/
 
+## Next Meeting
+
+* 2024-11-19
+
 ## Meeting Notes
 
 * [2024-11-12](https://github.com/openid/ipsie/wiki/2024%E2%80%9011%E2%80%9012)
