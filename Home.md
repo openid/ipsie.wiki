@@ -6,12 +6,13 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 
 ## Next Meeting
 
-* 2024-11-19
+* 2024-11-26
 
 [Full Calendar](https://openid.net/calendar/)
 
 ## Meeting Notes
 
+* [2024-11-19](https://github.com/openid/ipsie/wiki/2024%E2%80%9011%E2%80%9019)
 * [2024-11-12](https://github.com/openid/ipsie/wiki/2024%E2%80%9011%E2%80%9012)
 * [2024-10-22](https://github.com/openid/ipsie/wiki/2024%E2%80%9010%E2%80%9022)
 * [2024-10-08](https://github.com/openid/ipsie/wiki/2024%E2%80%9010%E2%80%9008)
