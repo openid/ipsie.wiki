@@ -3,6 +3,7 @@
 Weekly on Tuesdays at 9am Pacific Time
 
 Zoom meeting link: https://openid.net/wg/ipsie/
+Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meeting
 
