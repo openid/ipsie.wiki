@@ -8,8 +8,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meeting
 
-* No meetings Dec 24 or Dec 31
-* Meetings resume Jan 7
+* [2025-01-07](https://github.com/openid/ipsie/wiki/2025%E2%80%9001%E2%80%9007)
 
 [Full Calendar](https://openid.net/calendar/)
 
