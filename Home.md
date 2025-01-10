@@ -1,3 +1,5 @@
+[Working Group Home Page](https://openid.net/wg/ipsie/)
+
 ## Meeting Info
 
 Weekly on Tuesdays at 9am Pacific Time
