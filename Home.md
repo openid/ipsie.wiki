@@ -8,9 +8,13 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 
 Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
-## Next Meeting
+## Next Meetings
 
 * [2025-03-04](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9004)
+* [2025-03-11](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9011) - Dean will chair, Aaron out of town
+* 2025-03-18 - IETF week, no meeting
+* [2025-03-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9025) - Dean will chair, Aaron out of town
+* [2025-04-01](https://github.com/openid/ipsie/wiki/2025%E2%80%9004%E2%80%9001)
 
 [Full Calendar](https://openid.net/calendar/)
 
