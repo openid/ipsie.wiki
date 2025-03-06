@@ -10,7 +10,6 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* [2025-03-04](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9004)
 * [2025-03-11](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9011) - Dean will chair, Aaron out of town
 * 2025-03-18 - IETF week, no meeting
 * [2025-03-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9025) - Dean will chair, Aaron out of town
@@ -20,6 +19,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Meeting Notes
 
+* [2025-03-04](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9004)
 * [2025-02-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9002%E2%80%9025)
 * [2025-02-18](https://github.com/openid/ipsie/wiki/2025%E2%80%9002%E2%80%9018)
 * [2025-02-11](https://github.com/openid/ipsie/wiki/2025%E2%80%9002%E2%80%9011)
