@@ -10,13 +10,13 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* [2025-03-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9025) - Dean will chair, Aaron out of town
 * [2025-04-01](https://github.com/openid/ipsie/wiki/2025%E2%80%9004%E2%80%9001)
-* 2025-04-08 - OIDF meeting / IIW Week.  Meeting timing TBD.
+* 2025-04-08 - OIDF meeting / IIW Week.  Meeting to be cancelled.
 
 [Full Calendar](https://openid.net/calendar/)
 
 ## Meeting Notes
+* [2025-03-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9025)
 * [2025-03-11](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9011)
 * [2025-03-04](https://github.com/openid/ipsie/wiki/2025%E2%80%9003%E2%80%9004)
 * [2025-02-25](https://github.com/openid/ipsie/wiki/2025%E2%80%9002%E2%80%9025)
