@@ -10,11 +10,13 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* [2025-05-06](https://github.com/openid/ipsie/wiki/2025%E2%80%9005%E2%80%9006)
+* [2025-05-20](https://github.com/openid/ipsie/wiki/2025%E2%80%9005%E2%80%9020)
 
 [Full Calendar](https://openid.net/calendar/)
 
 ## Meeting Notes
+* [2025-05-13](https://github.com/openid/ipsie/wiki/2025%E2%80%9005%E2%80%9013)
+* [2025-05-06](https://github.com/openid/ipsie/wiki/2025%E2%80%9005%E2%80%9006)
 * [2025-04-29](https://github.com/openid/ipsie/wiki/2025%E2%80%9004%E2%80%9029)
 * [2025-04-22](https://github.com/openid/ipsie/wiki/2025%E2%80%9004%E2%80%9022)
 * [2025-04-15](https://github.com/openid/ipsie/wiki/2025%E2%80%9004%E2%80%9015)
