@@ -8,14 +8,15 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 
 Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
-## Working Group Adopted Drafts
-- [OIDC SL1](https://github.com/openid/ipsie-openid-sl1)
-
 ## Next Meetings
 
 * [2025-07-08](https://github.com/openid/ipsie/wiki/2025%E2%80%9007%E2%80%9008)
 
 [Full Calendar](https://openid.net/calendar/)
+
+## Working Group Adopted Drafts
+- [OIDC SL1](https://github.com/openid/ipsie-openid-sl1)
+
 
 ## Meeting Notes
 * [2025-07-01](https://github.com/openid/ipsie/wiki/2025%E2%80%9007%E2%80%9001)
