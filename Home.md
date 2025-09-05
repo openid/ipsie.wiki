@@ -16,6 +16,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Working Group Adopted Drafts
 - [OIDC SL1](https://github.com/openid/ipsie-openid-sl1)
+- [IPSIE Common Requirements Profile](https://github.com/openid/ipsie-common-requirements-profile)
 
 
 ## Meeting Notes
