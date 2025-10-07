@@ -9,7 +9,7 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
-* [2025-10-07](https://github.com/openid/ipsie/wiki/2025%E2%80%9010%E2%80%9007)
+* [2025-10-28](https://github.com/openid/ipsie/wiki/2025%E2%80%9010%E2%80%9028)
 
 
 [Full Calendar](https://openid.net/calendar/)
@@ -20,6 +20,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 
 ## Meeting Notes
+* [2025-10-07](https://github.com/openid/ipsie/wiki/2025%E2%80%9010%E2%80%9007)
 * [2025-09-30](https://github.com/openid/ipsie/wiki/2025%E2%80%9009%E2%80%9030)
 * [2025-09-23](https://github.com/openid/ipsie/wiki/2025%E2%80%9009%E2%80%9023)
 * [2025-09-16](https://github.com/openid/ipsie/wiki/2025%E2%80%9009%E2%80%9016)
