@@ -17,7 +17,8 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 * [2025-12-16](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9016)
 * 2025-12-23 cancelled for Christmas week
 * 2025-12-30 cancelled for New Year's week
-* [2026-01-06](https://github.com/openid/ipsie/wiki/2026%E2%80%9001%E2%80%9006)
+* 2026-01-06 cancelled for New Year's week
+* [2026-01-13](https://github.com/openid/ipsie/wiki/2026%E2%80%9001%E2%80%9013)
 
 
 [Full Calendar](https://openid.net/calendar/)
