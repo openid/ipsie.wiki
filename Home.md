@@ -19,9 +19,9 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 [Full Calendar](https://openid.net/calendar/)
 
 ## Working Group Adopted Drafts
-- [OIDC SL1](https://github.com/openid/ipsie-openid-sl1)
 - [IPSIE Common Requirements Profile](https://github.com/openid/ipsie-common-requirements-profile)
-
+- [OpenID Connect SL1](https://github.com/openid/ipsie-openid-sl1)
+- [SCIM AL1](https://github.com/openid/ipsie-scim-al1)
 
 ## Meeting Notes
 * [2025-12-09](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9009)
