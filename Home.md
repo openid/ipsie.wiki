@@ -9,7 +9,6 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
-* [2025-12-16](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9016)
 * 2025-12-23 cancelled for Christmas week
 * 2025-12-30 cancelled for New Year's week
 * 2026-01-06 cancelled for New Year's week
@@ -24,6 +23,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 - [SCIM AL1](https://github.com/openid/ipsie-scim-al1)
 
 ## Meeting Notes
+* [2025-12-16](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9016)
 * [2025-12-09](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9009)
 * [2025-12-02](https://github.com/openid/ipsie/wiki/2025%E2%80%9012%E2%80%9002)
 * [2025-11-18](https://github.com/openid/ipsie/wiki/2025%E2%80%9011%E2%80%9018)
