@@ -9,7 +9,14 @@ Zoom meeting link: https://openid.net/wg/ipsie/
 Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
-* [2026-02-24](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9024)
+
+* 2026-03-03 - Cancelled
+* 2026-03-10 - Aaron traveling, Dick to host meeting
+* 2026-03-17 - Aaron traveling, Dick to host meeting
+* 2026-03-24 - Aaron traveling, Dick to host meeting
+* 2026-03-31 - Aaron traveling, Dick to host meeting
+* 2026-04-03 - Regular call
+
 
 [Full Calendar](https://openid.net/calendar/)
 
@@ -19,6 +26,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 - [SCIM AL1](https://github.com/openid/ipsie-scim-al1)
 
 ## Meeting Notes
+* [2026-02-24](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9024)
 * [2026-02-17](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9017)
 * [2026-02-10](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9010)
 * [2026-02-03](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9003)
