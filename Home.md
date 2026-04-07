@@ -15,7 +15,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 * 2026-03-17 - Aaron traveling, Dick to host meeting
 * 2026-03-24 - Aaron traveling, Dick to host meeting
 * 2026-03-31 - Aaron traveling, Dick to host meeting
-* 2026-04-03 - Regular call
+* 2026-04-07 - Regular call
 
 
 [Full Calendar](https://openid.net/calendar/)
