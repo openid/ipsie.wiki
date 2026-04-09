@@ -10,12 +10,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* 2026-03-03 - Cancelled
-* 2026-03-10 - Aaron traveling, Dick to host meeting
-* 2026-03-17 - Aaron traveling, Dick to host meeting
-* 2026-03-24 - Aaron traveling, Dick to host meeting
-* 2026-03-31 - Aaron traveling, Dick to host meeting
-* 2026-04-07 - Regular call
+* [2026-04-14](https://github.com/openid/ipsie/wiki/2026%E2%80%9004%E2%80%9014)
 
 
 [Full Calendar](https://openid.net/calendar/)
@@ -26,6 +21,12 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 - [SCIM AL1](https://github.com/openid/ipsie-scim-al1)
 
 ## Meeting Notes
+* [2026-04-07](https://github.com/openid/ipsie/wiki/2026%E2%80%9004%E2%80%9007)
+* 2026-03-31 missing
+* [2026-03-24](https://lists.openid.net/pipermail/openid-specs-ipsie/Week-of-Mon-20260323/000172.html)
+* [2026-03-17](https://lists.openid.net/pipermail/openid-specs-ipsie/Week-of-Mon-20260316/000171.html)
+* [2026-03-10](https://lists.openid.net/pipermail/openid-specs-ipsie/Week-of-Mon-20260309/000170.html)
+* 2026-03-03 no call
 * [2026-02-24](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9024)
 * [2026-02-17](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9017)
 * [2026-02-10](https://github.com/openid/ipsie/wiki/2026%E2%80%9002%E2%80%9010)
