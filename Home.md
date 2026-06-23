@@ -10,7 +10,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* [2026-06-23](https://github.com/openid/ipsie/wiki/2026%E2%80%9006%E2%80%9023)
+* [2026-06-30](https://github.com/openid/ipsie/wiki/2026%E2%80%9006%E2%80%9030)
 
 [Full Calendar](https://openid.net/calendar/)
 
@@ -20,6 +20,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 - [SCIM AL1](https://github.com/openid/ipsie-scim-al1)
 
 ## Meeting Notes
+* [2026-06-23](https://github.com/openid/ipsie/wiki/2026%E2%80%9006%E2%80%9023)
 * [2026-05-19](https://github.com/openid/ipsie/wiki/2026%E2%80%9005%E2%80%9019)
 * [2026-05-12](https://github.com/openid/ipsie/wiki/2026%E2%80%9005%E2%80%9012)
 * [2026-05-05](https://github.com/openid/ipsie/wiki/2026%E2%80%9005%E2%80%9005)
