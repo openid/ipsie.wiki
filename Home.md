@@ -10,7 +10,7 @@ Notepad for minutes: https://hackmd.io/zbL4VSdhTcWnxlSwl43qVA
 
 ## Next Meetings
 
-* [2026-10-06](https://github.com/openid/ipsie/wiki/2026%E2%80%9010%E2%80%9006)
+* [2026-10-13](https://github.com/openid/ipsie/wiki/2026%E2%80%9010%E2%80%9013)
 
 [Full Calendar](https://openid.net/calendar/)
 
